@@ -1,6 +1,6 @@
 # Agent DAW translations
 
-The interface languages of [Agent DAW](https://github.com/TIME-FACTOR/agent-daw), Agent One's
+The interface languages of [Agent DAW](https://github.com/artistagentone/agent-daw), Agent One's
 desktop DAW. Agent DAW ships in English; every other language lives here, one file each, and
 Agent DAW downloads the one you pick in **Settings → Appearance → Language** from this
 repository — never from anywhere else. Fixing or adding a translation is a pull request here:
@@ -24,7 +24,7 @@ of it, kept under the same licence, with the product name changed to Agent DAW
 
 - **Keys.** Agent DAW asks for every text by a stable key such as `preferences.language.restart`.
   The English text of each key is Agent DAW's *English reference*,
-  [`en.json`](https://github.com/TIME-FACTOR/agent-daw/blob/develop/src/managed/Nota.Application/Localization/en.json)
+  [`en.json`](https://github.com/artistagentone/agent-daw/blob/develop/src/managed/Nota.Application/Localization/en.json)
   in the Agent DAW repository.
 - **References.** The [`published`](../../tree/published) branch holds a copy of the English
   reference for every Agent DAW release (`reference/0.59.0.json` …) and for the code in progress
